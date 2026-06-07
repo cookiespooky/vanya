@@ -7,7 +7,7 @@ image: /media/notepub_cover.png
 related: ["start", "how-it-works", "seo", "publishing", "example-post"]
 ---
 
-# Создайте сайт из Obsidian за 5 минут
+# Первый мини сайт тараканщика
 
 Вы пишете заметки — получаете готовый сайт.  
 Без CMS, без серверов, без сложной настройки.
